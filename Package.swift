@@ -28,7 +28,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/SUD-GLOBAL/sud-core-ios.git", exact: "3.0.0"),
+        .package(url: "https://github.com/SUD-GLOBAL/sud-core-ios.git", exact: "3.1.0"),
         .package(url: "https://github.com/cartysdk/Carty-swift-package-manager.git", exact: "1.10.0"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.7.0"),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.3"),
