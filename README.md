@@ -14,13 +14,12 @@
 | --- | --- |
 | `SUDM` | 广告聚合基础 SDK |
 | `SUDM-sudad` | 基础 SDK 和 SUDAD 广告适配器 |
-| `SUDM-fake` | 基础 SDK 和测试广告适配器 |
 | `SUDM-carty` | 基础 SDK 和 Carty 适配器 |
 | `SUDM-admob` | 基础 SDK 和 AdMob 适配器 |
 | `SUDM-max` | 基础 SDK 和 MAX 适配器 |
 | `SUDM-topon` | 基础 SDK、TopOn `6.5.90` 和配套的 AdMob 适配器 |
-| `SUDM-global` | 基础 SDK、Fake、Carty、AdMob、MAX 和 TopOn |
-| `SUDM-china` | 基础 SDK、Fake、Taku `6.5.90` 和 SUDAD |
+| `SUDM-global` | 基础 SDK、Carty、AdMob、MAX 和 TopOn |
+| `SUDM-china` | 基础 SDK、Taku `6.5.90` 和 SUDAD |
 
 Swift 中使用 `import SUDM`。Objective-C 中使用 `#import <SUDM/SUDM.h>`。
 

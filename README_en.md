@@ -14,13 +14,12 @@ Requires iOS 15.0 or later and Swift tools 5.6 or later.
 | --- | --- |
 | `SUDM` | Base ad mediation SDK |
 | `SUDM-sudad` | Base SDK and the SUDAD adapter |
-| `SUDM-fake` | Base SDK and the test ad adapter |
 | `SUDM-carty` | Base SDK and the Carty adapter |
 | `SUDM-admob` | Base SDK and the AdMob adapter |
 | `SUDM-max` | Base SDK and the MAX adapter |
 | `SUDM-topon` | Base SDK, TopOn `6.5.90`, and its AdMob adapter |
-| `SUDM-global` | Base SDK, Fake, Carty, AdMob, MAX, and TopOn |
-| `SUDM-china` | Base SDK, Fake, Taku `6.5.90`, and SUDAD |
+| `SUDM-global` | Base SDK, Carty, AdMob, MAX, and TopOn |
+| `SUDM-china` | Base SDK, Taku `6.5.90`, and SUDAD |
 
 Use `import SUDM` in Swift and `#import <SUDM/SUDM.h>` in Objective-C.
 
