@@ -7,7 +7,7 @@
 ## 通过 Swift Package Manager 集成
 
 1. 在 Xcode 中选择 **File > Add Package Dependencies…**，输入 `https://github.com/SUD-GLOBAL/sud-m-ios.git`。
-2. 选择 **Exact Version**，输入 `3.1.0`，点击 **Add Package**。
+2. 选择 **Exact Version**，输入 `3.2.0`，点击 **Add Package**。
 3. 将需要的产品添加到 App target，并在该 target 的 **Other Linker Flags** 中添加 `-ObjC`，保留 `$(inherited)`。
 
 | 产品 | 用途 |
@@ -35,8 +35,8 @@ SwiftPM 会自动引入 `SUDCoreKit`、`SUDReport` 和所选产品用到的广�
 source 'https://github.com/SUD-GLOBAL/Specs.git'
 source 'https://cdn.cocoapods.org/'
 
-pod 'SUDM/china', '3.1.0'
-# 海外组合：将上一行替换为 pod 'SUDM/global', '3.1.0'
+pod 'SUDM/china', '3.2.0'
+# 海外组合：将上一行替换为 pod 'SUDM/global', '3.2.0'
 ```
 
 随后运行 `pod install --repo-update`。CocoaPods 的 `SUDM` 默认选择 `global`；仅需基础运行时时使用 `SUDM/base`。基础库依赖会自动解析。
