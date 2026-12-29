@@ -2,7 +2,7 @@
 
 [English](README_en.md)
 
-支持 iOS 15.0 及以上。包清单要求 Swift 工具版本 5.6 或更高。
+支持 iOS 15.0 及以上。包清单要求 Swift 工具版本 5.9 或更高。
 
 ## 通过 Swift Package Manager 集成
 
@@ -18,6 +18,8 @@
 | `SUDM-admob` | 基础 SDK 和 AdMob 适配器 |
 | `SUDM-max` | 基础 SDK 和 MAX 适配器 |
 | `SUDM-topon` | 基础 SDK、TopOn `6.5.90` 和配套的 AdMob 适配器 |
+| `SUDM-gdt` | 基础 SDK 和优量汇（GDT）适配器 |
+| `SUDM-gromore` | 基础 SDK 和 GroMore（穿山甲）适配器 |
 | `SUDM-global` | 基础 SDK、Carty、AdMob、MAX 和 TopOn |
 | `SUDM-china` | 基础 SDK、Taku `6.5.90` 和 SUDAD |
 
