@@ -2,7 +2,7 @@
 
 [简体中文](README.md)
 
-Requires iOS 15.0 or later and Swift tools 5.6 or later.
+Requires iOS 15.0 or later and Swift tools 5.9 or later.
 
 ## Integrate with Swift Package Manager
 
@@ -18,6 +18,8 @@ Requires iOS 15.0 or later and Swift tools 5.6 or later.
 | `SUDM-admob` | Base SDK and the AdMob adapter |
 | `SUDM-max` | Base SDK and the MAX adapter |
 | `SUDM-topon` | Base SDK, TopOn `6.5.90`, and its AdMob adapter |
+| `SUDM-gdt` | Base SDK and the GDT adapter |
+| `SUDM-gromore` | Base SDK and the GroMore adapter |
 | `SUDM-global` | Base SDK, Carty, AdMob, MAX, and TopOn |
 | `SUDM-china` | Base SDK, Taku `6.5.90`, and SUDAD |
 
